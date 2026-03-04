@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML model artifacts
+catboost_info/
+*.pkl
+*.joblib
+
+# Data (too large for git)
+*.csv
+*.parquet
+*.feather
+
+# Caches
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Environment
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Model outputs (can be regenerated)
+models/
+oof/
+results/
