@@ -12,3 +12,7 @@ Selected solutions from my Kaggle machine learning competitions.
 - Per-target Ridge regression blending
 - 6-fold time-series cross-validation
 - Optimized for Sharpe-like rank correlation metric
+
+
+
+## Playgrounds
